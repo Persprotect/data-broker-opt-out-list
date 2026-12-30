@@ -2563,7 +2563,7 @@
     "company": "Numbercom",
     "domain": "number.com",
     "optOutUrl": "",
-    "optOutEmail": "privacy@thenumber.com",
+    "optOutEmail": "",
     "difficulty": "",
     "dataExposed": "",
     "optOutMethod": "",
